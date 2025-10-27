@@ -1,0 +1,228 @@
+{
+  "info": {
+    "_postman_id": "fe0e6937-4a83-421c-9c39-fc0ae07e2ca2",
+    "name": "Desenvolvimento_de_Sistemas_backend_2025-31",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "6621938"
+  },
+  "item": [
+    {
+      "name": "ServicoGestao",
+      "item": [
+        {
+          "name": "Listar Clientes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/gestao/clientes",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "clientes"
+              ]
+            },
+            "description": "GET /gestao/clientes"
+          },
+          "response": []
+        },
+        {
+          "name": "Listar Planos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/gestao/planos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "planos"
+              ]
+            },
+            "description": "GET /gestao/planos"
+          },
+          "response": []
+        },
+        {
+          "name": "Criar Assinatura",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/gestao/assinaturas",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "assinaturas"
+              ]
+            },
+            "description": "POST /gestao/assinaturas",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codCli\": 1,\n  \"codPlano\": 2,\n  \"custoFinal\": 89.9,\n  \"descricao\": \"Plano fidelidade anual\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Atualizar Plano",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/gestao/planos/idPlano",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "planos",
+                ":idPlano"
+              ]
+            },
+            "description": "PATCH /gestao/planos/:idPlano",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"custoMensal\": 129.9\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Assinaturas (TODOS)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/gestao/assinaturas/TODOS",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "assinaturas",
+                "TODOS"
+              ]
+            },
+            "description": "GET /gestao/assinaturas/TODOS"
+          },
+          "response": []
+        },
+        {
+          "name": "Assinaturas (ATIVOS)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/gestao/assinaturas/ATIVOS",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "assinaturas",
+                "ATIVOS"
+              ]
+            },
+            "description": "GET /gestao/assinaturas/ATIVOS"
+          },
+          "response": []
+        },
+        {
+          "name": "Assinaturas (CANCELADOS)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/gestao/assinaturas/CANCELADOS",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "assinaturas",
+                "CANCELADOS"
+              ]
+            },
+            "description": "GET /gestao/assinaturas/CANCELADOS"
+          },
+          "response": []
+        },
+        {
+          "name": "Assinaturas por Cliente",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/gestao/assinaturascliente/codcli",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "assinaturascliente",
+                ":codcli"
+              ]
+            },
+            "description": "GET /gestao/assinaturascliente/:codcli"
+          },
+          "response": []
+        },
+        {
+          "name": "Assinaturas por Plano",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/gestao/assinaturasplano/codplano",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "assinaturasplano",
+                ":codplano"
+              ]
+            },
+            "description": "GET /gestao/assinaturasplano/:codplano"
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
